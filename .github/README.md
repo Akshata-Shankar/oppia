@@ -26,7 +26,7 @@ Please refer to the [Installing Oppia page](https://github.com/oppia/oppia/wiki/
 
 ## Contributing
 
-The Oppia project is built by the community for the community. We welcome contributions from everyone, especially new contributors.
+The Oppia project is built by the community for the community. We welcome contributions from everyone, especially new contributors.(Even small contributions are valuable!)
 
 You can help with Oppia's development in many ways, including art, coding, design and documentation.
 
